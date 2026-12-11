@@ -1,0 +1,28 @@
+SWYNEX Embedded Systems Internship
+Task 1: Define Interfaces
+Project: Sensor Monitor (Simulated)
+
+VALIDATION EVIDENCE
+
+Test T01: Normal Input
+Expected: Valid sensor record is accepted.
+Observed: Record accepted successfully.
+Result: PASS
+
+Test T02: Missing Required Field
+Expected: Record with missing value is rejected.
+Observed: Missing required field: value.
+Result: PASS
+
+Test T03: Unsupported Sensor
+Expected: Unsupported sensor type is rejected.
+Observed: Unsupported sensor: humidity.
+Result: PASS
+
+DATA INTEGRITY
+Original practice-data.csv was used as the supplied input.
+Processed output was saved separately as processed-sensor-data.csv.
+The original input was not intentionally modified.
+
+NOTE
+All data is synthetic and used only for this simulated project.
