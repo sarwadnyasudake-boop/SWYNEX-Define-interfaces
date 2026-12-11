@@ -73,9 +73,9 @@ The processed dataset preserves the six original fields and introduces an additi
 **Logic:**
 
 ```text
-IF value > threshold
+IF value > threshold:
     threshold_exceeded = TRUE
-ELSE
+ELSE:
     threshold_exceeded = FALSE
 ```
 
@@ -106,13 +106,12 @@ Detailed results are available in `validation-results.csv` and `validation-evide
 
 ```text
 SWYNEX-Define-interfaces/
-│
 ├── README.md
 ├── interface-spec.md
 ├── practice-data.csv
 ├── processed-sensor-data.csv
-├── validation-results.csv
-└── validation-evidence.txt
+├── validation-evidence.txt
+└── validation-results.csv
 ```
 
 ## 🔐 08. Data Integrity & Assumptions
