@@ -139,11 +139,3 @@ It establishes a clear foundation for future sensor-monitoring and IoT applicati
 **Project Type:** Simulated / Documentation / Data Validation
 
 ---
-
-<p align="center">
-  <b>⚡ Building strong foundations in Embedded Systems, one project at a time.</b>
-</p>
-
-<p align="center">
-  ⭐ If you find this project interesting, feel free to explore the repository!
-</p>
