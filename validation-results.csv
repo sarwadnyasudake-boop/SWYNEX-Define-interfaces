@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept valid record,Accepted — Accepted,PASS,T01 test record; see validation-evidence.txt
+T02,Missing required input,Reject record because value is missing,Rejected — Missing required field(s): value,PASS,T02 test record; see validation-evidence.txt
+T03,Constraint violation,Reject record because humidity is not a supported sensor,Rejected — Unsupported sensor: humidity,PASS,T03 test record; see validation-evidence.txt
